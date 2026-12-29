@@ -1,23 +1,5 @@
 {
-
-Copy path
-
-rewrites
-:
-[
-
-Copy path
-
-0
-:
-{
-
-Copy path
-source
-:
-"/(.*)"
-
-Copy path
-destination
-:
-"/api/index.py"
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.py" }
+  ]
+}
